@@ -1,2 +1,2 @@
-# Mahila_udyam_digital_setu
-Mahila Udyam Setu is an AI-powered platform empowering women entrepreneurs and cooperatives through smart business advisory, personalized learning, credit assessment, invoice analysis, and data-driven insights.
+Alembic will be added as the database migration layer in the next phase.
+For the first clean boot, SQLAlchemy create_all is used.
