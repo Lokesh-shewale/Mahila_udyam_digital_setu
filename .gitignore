@@ -1,0 +1,23 @@
+.env
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+.env_config_backup
+
+# Python virtual environments
+venv/
+.venv/
+ai_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
