@@ -1,0 +1,619 @@
+/* =========================================
+   MAHILA UDYAM SETU
+   INVENTORY PAGE
+========================================= */
+
+.nav-section {
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.nav-section-title {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #a3a3a3;
+    margin: 0 12px 8px;
+}
+
+.notification-badge {
+    margin-left: auto;
+    min-width: 21px;
+    height: 21px;
+    padding: 0 6px;
+    border-radius: 20px;
+    background: #7c3aed;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.inventory-content {
+    padding: 30px 35px 50px;
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.inventory-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.inventory-heading h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.inventory-heading p {
+    margin-top: 6px;
+    color: #8b8b8b;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.inventory-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.inventory-btn {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.inventory-btn:hover {
+    opacity: 0.9;
+}
+
+.stock-in-btn {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.stock-out-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.adjust-btn {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.inventory-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.inventory-stat-card {
+    background: white;
+    border: 1px solid #eeeef2;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.inventory-stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.inventory-stat-icon.purple {
+    background: #f0e7ff;
+    color: #7c3aed;
+}
+
+.inventory-stat-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.inventory-stat-icon.orange {
+    background: #fff0d9;
+    color: #f59e0b;
+}
+
+.inventory-stat-icon.red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.inventory-stat-card span {
+    display: block;
+    font-size: 13px;
+    color: #8b8b8b;
+    margin-bottom: 4px;
+}
+
+.inventory-stat-card strong {
+    font-size: 23px;
+}
+
+
+/* =========================================
+   TOOLBAR
+========================================= */
+
+.inventory-toolbar {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.inventory-search {
+    width: 330px;
+    height: 44px;
+    background: white;
+    border: 1px solid #dddde5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    gap: 10px;
+}
+
+.inventory-search i {
+    color: #888;
+}
+
+.inventory-search input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.inventory-toolbar select {
+    height: 44px;
+    border: 1px solid #dddde5;
+    border-radius: 10px;
+    padding: 0 14px;
+    background: white;
+    color: #444;
+    outline: none;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.inventory-table-container {
+    background: white;
+    border: 1px solid #eeeef2;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.inventory-table th {
+    text-align: left;
+    padding: 16px;
+    font-size: 12px;
+    color: #777;
+    background: #fafafa;
+    font-weight: 600;
+}
+
+.inventory-table td {
+    padding: 17px 16px;
+    border-top: 1px solid #f0f0f2;
+    font-size: 13px;
+    color: #444;
+}
+
+.product-name {
+    font-weight: 700;
+    color: #222;
+}
+
+.product-sku {
+    color: #777;
+}
+
+.current-stock {
+    font-weight: 700;
+}
+
+.stock-good {
+    color: #15803d;
+}
+
+.stock-low {
+    color: #d97706;
+}
+
+.stock-empty {
+    color: #dc2626;
+}
+
+
+/* =========================================
+   STATUS
+========================================= */
+
+.inventory-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.status-in-stock {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-low-stock {
+    background: #fff0d9;
+    color: #d97706;
+}
+
+.status-out-of-stock {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* =========================================
+   ACTION BUTTON
+========================================= */
+
+.history-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 9px;
+    background: #f0e7ff;
+    color: #7c3aed;
+    cursor: pointer;
+}
+
+.history-btn:hover {
+    background: #e9d5ff;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.inventory-empty {
+    display: none;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.inventory-empty-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #f0e7ff;
+    color: #7c3aed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.inventory-empty h3 {
+    margin-bottom: 8px;
+}
+
+.inventory-empty p {
+    color: #999;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.inventory-message {
+    padding: 13px 15px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.inventory-message.success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.inventory-message.error {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-overlay.show {
+    display: flex;
+}
+
+.inventory-modal,
+.history-modal {
+    width: 100%;
+    max-width: 520px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.history-modal {
+    max-width: 760px;
+    max-height: 80vh;
+}
+
+
+/* =========================================
+   MODAL HEADER
+========================================= */
+
+.modal-header {
+    padding: 20px 22px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.modal-header p {
+    margin-top: 5px;
+    color: #888;
+    font-size: 12px;
+}
+
+.modal-close {
+    border: none;
+    background: #f5f5f5;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #666;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+#stockForm {
+    padding: 22px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #dddde5;
+    border-radius: 9px;
+    padding: 11px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* =========================================
+   MODAL ACTIONS
+========================================= */
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 5px;
+}
+
+.modal-cancel,
+.modal-submit {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal-cancel {
+    background: #f3f4f6;
+    color: #555;
+}
+
+.modal-submit {
+    background: #7c3aed;
+    color: white;
+}
+
+
+/* =========================================
+   HISTORY
+========================================= */
+
+.history-content {
+    padding: 20px;
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+.history-item {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 10px;
+}
+
+.history-item:last-child {
+    margin-bottom: 0;
+}
+
+.history-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 7px;
+}
+
+.history-type {
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.history-date {
+    font-size: 11px;
+    color: #999;
+}
+
+.history-details {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.history-stock {
+    font-weight: 700;
+}
+
+.history-in {
+    color: #15803d;
+}
+
+.history-out {
+    color: #dc2626;
+}
+
+.history-adjust {
+    color: #7c3aed;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+    .inventory-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .inventory-heading {
+        align-items: flex-start;
+        gap: 20px;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 700px) {
+    .inventory-content {
+        padding: 20px;
+    }
+    .inventory-stats {
+        grid-template-columns: 1fr;
+    }
+    .inventory-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .inventory-toolbar {
+        flex-direction: column;
+    }
+    .inventory-search {
+        width: 100%;
+    }
+    .inventory-table-container {
+        overflow-x: auto;
+    }
+    .inventory-table {
+        min-width: 800px;
+    }
+}

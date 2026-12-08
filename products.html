@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Products</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/products.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div>
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+                </div>
+
+            </div>
+
+
+            <nav class="sidebar-nav">
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">MAIN</span>
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Dashboard</span>
+
+                    </a>
+
+                    <a href="products.html" class="nav-item active">
+
+                        <i class="fa-solid fa-box"></i>
+                        <span>Products</span>
+
+                    </a>
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+                        <span>Customers</span>
+
+                    </a>
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">BUSINESS</span>
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <span>Payments</span>
+
+                    </a>
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Invoices</span>
+
+                    </a>
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">SYSTEM</span>
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+
+                </a>
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+
+        <main class="main">
+
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+                <div class="page-heading">
+
+                    <h1>Products</h1>
+
+                    <p>
+                        Manage your products and inventory.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="icon-button">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            <span>PS</span>
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong>
+                            Business Owner
+                        </strong>
+
+                            <span id="profileBusinessName">
+                            Business
+                        </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+
+            <section class="content products-content">
+
+
+                <!-- PAGE HEADER -->
+
+                <div class="products-header">
+
+                    <div>
+
+                        <h2>All Products</h2>
+
+                        <p id="productCount">
+                            Loading products...
+                        </p>
+
+                    </div>
+
+
+                    <button class="add-product-btn" id="addProductButton">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Product
+
+                </button>
+
+                </div>
+
+
+                <!-- SEARCH -->
+
+                <div class="products-toolbar">
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="productSearch" placeholder="Search products...">
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT TABLE -->
+
+                <div class="products-card">
+
+                    <div class="table-wrapper">
+
+                        <table class="products-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>Product</th>
+
+                                    <th>Category</th>
+
+                                    <th>SKU</th>
+
+                                    <th>Price</th>
+
+                                    <th>Stock</th>
+
+                                    <th>Status</th>
+
+                                    <th>Actions</th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody id="productsTableBody">
+
+                                <tr>
+
+                                    <td colspan="7">
+
+                                        <div class="products-loading">
+
+                                            <i class="fa-solid fa-spinner fa-spin"></i> Loading products...
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- EMPTY STATE -->
+
+                    <div class="products-empty" id="productsEmpty" style="display: none;">
+
+                        <div class="empty-icon">
+
+                            <i class="fa-solid fa-box-open"></i>
+
+                        </div>
+
+                        <h3>No products yet</h3>
+
+                        <p>
+                            Add your first product to start managing your inventory.
+                        </p>
+
+                        <button class="add-product-btn" id="emptyAddProductButton">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Add Product
+
+                    </button>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="products-message" id="productsMessage"></div>
+
+                <!-- =========================================
+     ADD PRODUCT MODAL
+========================================= -->
+
+                <div class="product-modal" id="productModal">
+
+                    <div class="product-modal-overlay" id="productModalOverlay"></div>
+
+                    <div class="product-modal-content">
+
+                        <div class="product-modal-header">
+
+                            <div>
+                                <h2>Add Product</h2>
+                                <p>Enter the details of your new product.</p>
+                            </div>
+
+                            <button type="button" class="modal-close" id="closeProductModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+                        </div>
+
+
+                        <form id="addProductForm">
+
+                            <div class="form-grid">
+
+                                <!-- PRODUCT NAME -->
+
+                                <div class="form-group form-full">
+
+                                    <label for="productName">
+                        Product Name <span>*</span>
+                    </label>
+
+                                    <input type="text" id="productName" name="name" placeholder="e.g. Handmade Candle" required>
+
+                                </div>
+
+
+                                <!-- DESCRIPTION -->
+
+                                <div class="form-group form-full">
+
+                                    <label for="productDescription">
+                        Description
+                    </label>
+
+                                    <textarea id="productDescription" name="description" rows="3" placeholder="Describe your product..."></textarea>
+
+                                </div>
+
+
+                                <!-- CATEGORY -->
+
+                                <div class="form-group">
+
+                                    <label for="productCategory">
+                        Category
+                    </label>
+
+                                    <input type="text" id="productCategory" name="category" placeholder="e.g. Handmade Products">
+
+                                </div>
+
+
+                                <!-- SKU -->
+
+                                <div class="form-group">
+
+                                    <label for="productSku">
+                        SKU
+                    </label>
+
+                                    <input type="text" id="productSku" name="sku" placeholder="e.g. HP-001">
+
+                                </div>
+
+
+                                <!-- PRICE -->
+
+                                <div class="form-group">
+
+                                    <label for="productPrice">
+                        Price <span>*</span>
+                    </label>
+
+                                    <input type="number" id="productPrice" name="price" min="0" step="0.01" placeholder="0.00" required>
+
+                                </div>
+
+
+                                <!-- STOCK -->
+
+                                <div class="form-group">
+
+                                    <label for="productStock">
+                        Stock Quantity <span>*</span>
+                    </label>
+
+                                    <input type="number" id="productStock" name="stock_quantity" min="0" step="1" placeholder="0" required>
+
+                                </div>
+
+
+                                <!-- LOW STOCK THRESHOLD -->
+
+                                <div class="form-group">
+
+                                    <label for="productLowStock">
+                        Low Stock Threshold
+                    </label>
+
+                                    <input type="number" id="productLowStock" name="low_stock_threshold" min="0" step="1" value="5">
+
+                                </div>
+
+
+                                <!-- UNIT -->
+
+                                <div class="form-group">
+
+                                    <label for="productUnit">
+                        Unit
+                    </label>
+
+                                    <select id="productUnit" name="unit">
+
+                        <option value="piece">Piece</option>
+                        <option value="kg">Kg</option>
+                        <option value="gram">Gram</option>
+                        <option value="litre">Litre</option>
+                        <option value="ml">ml</option>
+                        <option value="box">Box</option>
+                        <option value="pack">Pack</option>
+
+                    </select>
+
+                                </div>
+
+
+                                <!-- STATUS -->
+
+                                <div class="form-group">
+
+                                    <label for="productStatus">
+                        Status
+                    </label>
+
+                                    <select id="productStatus" name="status">
+
+                        <option value="ACTIVE">
+                            Active
+                        </option>
+
+                        <option value="INACTIVE">
+                            Inactive
+                        </option>
+
+                    </select>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="product-form-error" id="productFormError"></div>
+
+
+                            <div class="product-modal-footer">
+
+                                <button type="button" class="cancel-product-btn" id="cancelProductButton">
+                    Cancel
+                </button>
+
+                                <button type="submit" class="save-product-btn" id="saveProductButton">
+                    <i class="fa-solid fa-plus"></i>
+                    Add Product
+                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/products.js"></script>
+
+</body>
+
+</html>

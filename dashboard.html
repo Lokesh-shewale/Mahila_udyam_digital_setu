@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div>
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+                    <a href="dashboard.html" class="nav-item active">
+
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Dashboard</span>
+
+                    </a>
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+                        <span>Products</span>
+
+                    </a>
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+                        <span>Customers</span>
+
+                    </a>
+
+                    <a href="orders.html" class="nav-item">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Orders</span>
+                    </a>
+
+                </div>
+
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <span>Payments</span>
+
+                    </a>
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Invoices</span>
+
+                    </a>
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+
+                </a>
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main">
+
+            <!-- TOP BAR -->
+
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+                <div class="page-heading">
+
+                    <h1>Dashboard</h1>
+
+                    <p>
+                        Welcome back! Here's what's happening with your business.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="icon-button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            <span>PS</span>
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong id="dashboardUserName">Business Owner</strong>
+                            <span id="dashboardBusinessName">Entrepreneur</span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= CONTENT ================= -->
+
+            <section class="content">
+
+
+                <!-- Welcome Banner -->
+
+                <div class="welcome-banner">
+
+                    <div class="welcome-text">
+
+                        <span class="welcome-label">
+                        BUSINESS OVERVIEW
+                    </span>
+
+                        <h2>
+                            Grow your business with confidence.
+                        </h2>
+
+                        <p>
+                            Manage your products, customers, orders and payments from one place.
+                        </p>
+
+                    </div>
+
+
+                    <div class="welcome-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= STAT CARDS ================= -->
+
+                <div class="stats-grid">
+
+
+                    <!-- Revenue -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon revenue">
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+                            </div>
+
+                            <span class="growth positive">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            12.5%
+                        </span>
+
+                        </div>
+
+                        <p class="stat-label">
+                            Total Revenue
+                        </p>
+
+                        <h2 id="dashboardRevenue">
+                            ₹0
+                        </h2>
+
+                        <span class="stat-description">
+                             Paid revenue
+                        </span>
+
+                    </div>
+
+
+                    <!-- Orders -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon orders">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                            </div>
+
+                            <span class="growth positive">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            8.2%
+                        </span>
+
+                        </div>
+
+                        <p class="stat-label">
+                            Total Orders
+                        </p>
+
+                        <h2 id="dashboardOrders">
+                            0
+                        </h2>
+
+                        <span class="stat-description">
+                            Total orders
+                        </span>
+                    </div>
+
+
+                    <!-- Customers -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon customers">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+
+                            <span class="growth positive">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            5.4%
+                        </span>
+
+                        </div>
+
+                        <p class="stat-label">
+                            Customers
+                        </p>
+
+                        <h2 id="dashboardCustomers">
+                            0
+                        </h2>
+
+                        <span class="stat-description">
+                             Active customers
+                        </span>
+
+                    </div>
+
+
+                    <!-- Products -->
+
+                    <div class="stat-card">
+
+                        <div class="stat-top">
+
+                            <div class="stat-icon products">
+                                <i class="fa-solid fa-box"></i>
+                            </div>
+
+                            <span class="growth warning" id="dashboardLowStock">
+                                0 low stock
+                            </span>
+
+                        </div>
+
+                        <p class="stat-label">
+                            Products
+                        </p>
+
+                        <h2 id="dashboardProducts">
+                            0
+                        </h2>
+
+                        <span class="stat-description">
+                            Active products
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= MAIN GRID ================= -->
+
+                <div class="dashboard-grid">
+
+
+                    <!-- Revenue Chart -->
+
+                    <div class="dashboard-card revenue-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>
+                                    Revenue Overview
+                                </h3>
+
+                                <p>
+                                    Monthly revenue performance
+                                </p>
+
+                            </div>
+
+
+                            <select class="period-select">
+
+                            <option>
+                                Last 6 months
+                            </option>
+
+                            <option>
+                                Last 12 months
+                            </option>
+
+                            <option>
+                                This year
+                            </option>
+
+                        </select>
+
+                        </div>
+
+
+                        <!-- Chart -->
+
+                        <div class="chart">
+
+                            <div class="chart-y-axis">
+
+                                <span>₹50K</span>
+                                <span>₹40K</span>
+                                <span>₹30K</span>
+                                <span>₹20K</span>
+                                <span>₹10K</span>
+                                <span>₹0</span>
+
+                            </div>
+
+
+                            <div class="chart-area">
+
+                                <div class="grid-line line-1"></div>
+                                <div class="grid-line line-2"></div>
+                                <div class="grid-line line-3"></div>
+                                <div class="grid-line line-4"></div>
+                                <div class="grid-line line-5"></div>
+
+
+                                <svg viewBox="0 0 700 280" preserveAspectRatio="none" class="revenue-line">
+
+                                <defs>
+
+                                    <linearGradient
+                                        id="areaGradient"
+                                        x1="0"
+                                        y1="0"
+                                        x2="0"
+                                        y2="1"
+                                    >
+
+                                        <stop
+                                            offset="0%"
+                                            stop-color="#7c3aed"
+                                            stop-opacity="0.25"
+                                        />
+
+                                        <stop
+                                            offset="100%"
+                                            stop-color="#7c3aed"
+                                            stop-opacity="0"
+                                        />
+
+                                    </linearGradient>
+
+                                </defs>
+
+
+                                <path
+                                    class="area"
+                                    d="
+                                    M0,220
+                                    C80,210 90,180 140,190
+                                    C200,200 210,145 260,150
+                                    C310,155 330,115 370,130
+                                    C420,145 450,85 500,105
+                                    C550,125 570,65 610,75
+                                    C650,85 670,40 700,50
+                                    L700,280
+                                    L0,280 Z
+                                    "
+                                />
+
+
+                                <path
+                                    class="line"
+                                    d="
+                                    M0,220
+                                    C80,210 90,180 140,190
+                                    C200,200 210,145 260,150
+                                    C310,155 330,115 370,130
+                                    C420,145 450,85 500,105
+                                    C550,125 570,65 610,75
+                                    C650,85 670,40 700,50
+                                    "
+                                />
+
+                            </svg>
+
+
+                                <div class="chart-months">
+
+                                    <span>May</span>
+                                    <span>Jun</span>
+                                    <span>Jul</span>
+                                    <span>Aug</span>
+                                    <span>Sep</span>
+                                    <span>Oct</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Order Status -->
+
+                    <div class="dashboard-card">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>
+                                    Order Status
+                                </h3>
+
+                                <p>
+                                    Current order pipeline
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="order-status">
+
+
+                            <div class="status-row">
+
+                                <div class="status-info">
+
+                                    <span class="status-dot pending"></span>
+
+                                    <span>
+                                    Pending
+                                </span>
+
+                                </div>
+
+                                <strong id="pendingOrders">0</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div class="progress-bar pending-bar" id="pendingOrdersBar" style="width: 0%"></div>
+
+                            </div>
+
+
+                            <div class="status-row">
+
+                                <div class="status-info">
+
+                                    <span class="status-dot processing"></span>
+
+                                    <span>
+                                    Processing
+                                </span>
+
+                                </div>
+
+                                <strong id="processingOrders">0</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div class="progress-bar processing-bar" id="processingOrdersBar" style="width: 0%">
+                                </div>
+
+                            </div>
+
+
+                            <div class="status-row">
+
+                                <div class="status-info">
+
+                                    <span class="status-dot shipped"></span>
+
+                                    <span>
+                                    Shipped
+                                </span>
+
+                                </div>
+
+                                <strong id="shippedOrders">0</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div class="progress-bar shipped-bar" id="shippedOrdersBar" style="width: 0%">
+                                </div>
+
+                            </div>
+
+
+                            <div class="status-row">
+
+                                <div class="status-info">
+
+                                    <span class="status-dot delivered"></span>
+
+                                    <span>
+                                    Delivered
+                                </span>
+
+                                </div>
+
+                                <strong id="deliveredOrders">0</strong>
+
+                            </div>
+
+
+                            <div class="progress">
+
+                                <div class="progress-bar delivered-bar" id="deliveredOrdersBar" style="width: 0%">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= BOTTOM GRID ================= -->
+
+                <div class="bottom-grid">
+
+
+                    <!-- Recent Orders -->
+
+                    <div class="dashboard-card recent-orders">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>
+                                    Recent Orders
+                                </h3>
+
+                                <p>
+                                    Latest customer orders
+                                </p>
+
+                            </div>
+
+                            <a href="#" class="view-all">
+                            View all
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        </div>
+
+
+                        <div class="table-container">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+
+                                        <th>
+                                            ORDER
+                                        </th>
+
+                                        <th>
+                                            CUSTOMER
+                                        </th>
+
+                                        <th>
+                                            AMOUNT
+                                        </th>
+
+                                        <th>
+                                            STATUS
+                                        </th>
+
+                                    </tr>
+
+                                </thead>
+
+
+                                <tbody>
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                            #ORD-1024
+                                        </strong>
+                                        </td>
+
+                                        <td>
+                                            Priya Sharma
+                                        </td>
+
+                                        <td>
+                                            ₹4,250
+                                        </td>
+
+                                        <td>
+                                            <span class="badge delivered">
+                                            Delivered
+                                        </span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                            #ORD-1023
+                                        </strong>
+                                        </td>
+
+                                        <td>
+                                            Neha Patel
+                                        </td>
+
+                                        <td>
+                                            ₹2,850
+                                        </td>
+
+                                        <td>
+                                            <span class="badge processing">
+                                            Processing
+                                        </span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                            #ORD-1022
+                                        </strong>
+                                        </td>
+
+                                        <td>
+                                            Anjali Desai
+                                        </td>
+
+                                        <td>
+                                            ₹6,400
+                                        </td>
+
+                                        <td>
+                                            <span class="badge pending">
+                                            Pending
+                                        </span>
+                                        </td>
+
+                                    </tr>
+
+
+                                    <tr>
+
+                                        <td>
+                                            <strong>
+                                            #ORD-1021
+                                        </strong>
+                                        </td>
+
+                                        <td>
+                                            Kavita Joshi
+                                        </td>
+
+                                        <td>
+                                            ₹3,200
+                                        </td>
+
+                                        <td>
+                                            <span class="badge delivered">
+                                            Delivered
+                                        </span>
+                                        </td>
+
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Low Stock -->
+
+                    <div class="dashboard-card low-stock">
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <h3>
+                                    Low Stock Alert
+                                </h3>
+
+                                <p>
+                                    Products that need attention
+                                </p>
+
+                            </div>
+
+                            <i class="fa-solid fa-triangle-exclamation alert-icon"></i>
+
+                        </div>
+
+
+                        <div class="stock-list">
+
+
+                            <div class="stock-item">
+
+                                <div class="product-icon">
+                                    <i class="fa-solid fa-shirt"></i>
+                                </div>
+
+                                <div class="product-info">
+
+                                    <strong>
+                                    Handmade Kurti
+                                </strong>
+
+                                    <span>
+                                    SKU: KRT-001
+                                </span>
+
+                                </div>
+
+                                <div class="stock-number danger">
+                                    3 left
+                                </div>
+
+                            </div>
+
+
+                            <div class="stock-item">
+
+                                <div class="product-icon">
+                                    <i class="fa-solid fa-basket-shopping"></i>
+                                </div>
+
+                                <div class="product-info">
+
+                                    <strong>
+                                    Bamboo Basket
+                                </strong>
+
+                                    <span>
+                                    SKU: BSK-014
+                                </span>
+
+                                </div>
+
+                                <div class="stock-number warning">
+                                    7 left
+                                </div>
+
+                            </div>
+
+
+                            <div class="stock-item">
+
+                                <div class="product-icon">
+                                    <i class="fa-solid fa-mug-hot"></i>
+                                </div>
+
+                                <div class="product-info">
+
+                                    <strong>
+                                    Ceramic Mug
+                                </strong>
+
+                                    <span>
+                                    SKU: MUG-008
+                                </span>
+
+                                </div>
+
+                                <div class="stock-number warning">
+                                    8 left
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <button class="stock-button">
+                        Manage Inventory
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

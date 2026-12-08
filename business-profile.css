@@ -1,0 +1,402 @@
+/* =========================================
+   BUSINESS PROFILE
+========================================= */
+
+.business-profile-content {
+    padding-bottom: 40px;
+}
+
+
+/* =========================================
+   HEADER CARD
+========================================= */
+
+.profile-header-card {
+    background: linear-gradient(135deg, #6d28d9, #8b5cf6);
+    border-radius: 18px;
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: white;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(109, 40, 217, 0.15);
+}
+
+.business-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.profile-header-card h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+.profile-header-card p {
+    margin: 0;
+    opacity: 0.85;
+}
+
+.profile-status {
+    margin-left: auto;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   GRID
+========================================= */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.profile-card {
+    background: #ffffff;
+    border: 1px solid #eeeef3;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+}
+
+.profile-card-full {
+    grid-column: 1 / -1;
+}
+
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.card-title-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #f1e8ff;
+    color: #7c3aed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.card-title h3 {
+    margin: 0 0 4px;
+    font-size: 17px;
+}
+
+.card-title p {
+    margin: 0;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.detail-item span {
+    color: #888;
+    font-size: 12px;
+}
+
+.detail-item strong {
+    color: #222;
+    font-size: 15px;
+    word-break: break-word;
+}
+
+
+/* =========================================
+   ADDRESS
+========================================= */
+
+.address-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: #faf9ff;
+    border: 1px solid #eee8ff;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.address-box>i {
+    color: #7c3aed;
+    font-size: 20px;
+    margin-top: 2px;
+}
+
+.address-box strong {
+    display: block;
+    color: #222;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.address-box p {
+    margin: 5px 0 0;
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.profile-message {
+    margin-top: 20px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    display: none;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   CREATE BUSINESS PROFILE
+========================================= */
+
+.create-business-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 24px;
+    border: 1px solid #eeeef3;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+}
+
+.create-business-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.create-business-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: #f1e8ff;
+    color: #7c3aed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+.create-business-header h2 {
+    margin: 0 0 5px;
+    font-size: 21px;
+    font-weight: 700;
+    color: #171717;
+}
+
+.create-business-header p {
+    margin: 0;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   CREATE BUSINESS FORM
+========================================= */
+
+.create-business-card .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.create-business-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.create-business-card .form-group-full {
+    grid-column: 1 / -1;
+}
+
+.create-business-card label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.create-business-card label span {
+    color: #ef4444;
+}
+
+.create-business-card input,
+.create-business-card textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    color: #222;
+    background: #fff;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.create-business-card input {
+    height: 44px;
+}
+
+.create-business-card textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.create-business-card input::placeholder,
+.create-business-card textarea::placeholder {
+    color: #aaa;
+}
+
+.create-business-card input:focus,
+.create-business-card textarea:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.10);
+}
+
+
+/* =========================================
+   CREATE BUSINESS BUTTON
+========================================= */
+
+.create-business-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 26px;
+}
+
+.primary-business-button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    background: #7c3aed;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.primary-business-button:hover {
+    background: #6d28d9;
+    transform: translateY(-1px);
+}
+
+.primary-business-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+    .profile-card-full {
+        grid-column: auto;
+    }
+    .create-business-card .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .create-business-card .form-group-full {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .profile-header-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+    .profile-status {
+        margin-left: 0;
+    }
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+    .create-business-card {
+        padding: 20px;
+    }
+    .create-business-header {
+        align-items: flex-start;
+    }
+    .create-business-header h2 {
+        font-size: 18px;
+    }
+    .create-business-actions {
+        justify-content: stretch;
+    }
+    .primary-business-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .create-business-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 18px;
+    }
+}

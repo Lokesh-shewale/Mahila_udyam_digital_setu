@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Customers</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/customers.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+                </div>
+
+            </div>
+
+
+            <!-- ================= SIDEBAR NAVIGATION ================= -->
+
+            <nav class="sidebar-nav">
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item active">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Invoices</span>
+
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- ================= SIDEBAR BOTTOM ================= -->
+
+            <div class="sidebar-bottom">
+
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main">
+
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+                <div class="page-heading">
+
+                    <h1>Customers</h1>
+
+                    <p>
+                        Manage your customers and their information.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="icon-button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            <span>PS</span>
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong>
+                            Business Owner
+                        </strong>
+
+                            <span id="profileBusinessName">
+                            Business
+                        </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- =========================================
+             CONTENT
+        ========================================== -->
+
+            <section class="content customers-content">
+
+
+                <!-- PAGE HEADER -->
+
+                <div class="customers-header">
+
+                    <div>
+
+                        <h2>All Customers</h2>
+
+                        <p id="customerCount">
+                            Loading customers...
+                        </p>
+
+                    </div>
+
+
+                    <button class="add-customer-btn" id="addCustomerButton">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Customer
+
+                </button>
+
+                </div>
+
+
+                <!-- SEARCH -->
+
+                <div class="customers-toolbar">
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="customerSearch" placeholder="Search customers...">
+
+                    </div>
+
+                </div>
+
+
+                <!-- CUSTOMER TABLE -->
+
+                <div class="customers-card">
+
+                    <div class="table-wrapper">
+
+                        <table class="customers-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>Customer</th>
+
+                                    <th>Mobile</th>
+
+                                    <th>Email</th>
+
+                                    <th>Location</th>
+
+                                    <th>Status</th>
+
+                                    <th>Actions</th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody id="customersTableBody">
+
+                                <tr>
+
+                                    <td colspan="6">
+
+                                        <div class="customers-loading">
+
+                                            <i class="fa-solid fa-spinner fa-spin"></i> Loading customers...
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <!-- EMPTY STATE -->
+
+                    <div class="customers-empty" id="customersEmpty" style="display: none;">
+
+                        <div class="empty-icon">
+
+                            <i class="fa-solid fa-user-group"></i>
+
+                        </div>
+
+                        <h3>No customers yet</h3>
+
+                        <p>
+                            Add your first customer to start managing your customers.
+                        </p>
+
+                        <button class="add-customer-btn" id="emptyAddCustomerButton">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Add Customer
+
+                    </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div class="customers-message" id="customersMessage"></div>
+
+
+                <!-- =========================================
+                 CUSTOMER MODAL
+            ========================================== -->
+
+                <div class="customer-modal" id="customerModal">
+
+                    <div class="customer-modal-overlay" id="customerModalOverlay"></div>
+
+
+                    <div class="customer-modal-content">
+
+
+                        <!-- MODAL HEADER -->
+
+                        <div class="customer-modal-header">
+
+                            <div>
+
+                                <h2>Add Customer</h2>
+
+                                <p>
+                                    Enter the details of your new customer.
+                                </p>
+
+                            </div>
+
+
+                            <button type="button" class="modal-close" id="closeCustomerModal">
+
+                            <i class="fa-solid fa-xmark"></i>
+
+                        </button>
+
+                        </div>
+
+
+                        <!-- FORM -->
+
+                        <form id="customerForm">
+
+                            <div class="form-grid">
+
+
+                                <!-- NAME -->
+
+                                <div class="form-group form-full">
+
+                                    <label for="customerName">
+
+                                    Customer Name
+                                    <span>*</span>
+
+                                </label>
+
+                                    <input type="text" id="customerName" placeholder="e.g. Priya Sharma" required>
+
+                                </div>
+
+
+                                <!-- MOBILE -->
+
+                                <div class="form-group">
+
+                                    <label for="customerMobile">
+                                    Mobile
+                                </label>
+
+                                    <input type="text" id="customerMobile" placeholder="e.g. 9876543210">
+
+                                </div>
+
+
+                                <!-- EMAIL -->
+
+                                <div class="form-group">
+
+                                    <label for="customerEmail">
+                                    Email
+                                </label>
+
+                                    <input type="email" id="customerEmail" placeholder="e.g. priya@example.com">
+
+                                </div>
+
+
+                                <!-- ADDRESS -->
+
+                                <div class="form-group form-full">
+
+                                    <label for="customerAddress">
+                                    Address
+                                </label>
+
+                                    <textarea id="customerAddress" rows="2" placeholder="Enter customer address"></textarea>
+
+                                </div>
+
+
+                                <!-- CITY -->
+
+                                <div class="form-group">
+
+                                    <label for="customerCity">
+                                    City
+                                </label>
+
+                                    <input type="text" id="customerCity" placeholder="e.g. Mumbai">
+
+                                </div>
+
+
+                                <!-- STATE -->
+
+                                <div class="form-group">
+
+                                    <label for="customerState">
+                                    State
+                                </label>
+
+                                    <input type="text" id="customerState" placeholder="e.g. Maharashtra">
+
+                                </div>
+
+
+                                <!-- PINCODE -->
+
+                                <div class="form-group">
+
+                                    <label for="customerPincode">
+                                    Pincode
+                                </label>
+
+                                    <input type="text" id="customerPincode" placeholder="e.g. 400001">
+
+                                </div>
+
+
+                                <!-- STATUS -->
+
+                                <div class="form-group">
+
+                                    <label for="customerStatus">
+                                    Status
+                                </label>
+
+                                    <select id="customerStatus">
+
+                                    <option value="ACTIVE">
+                                        Active
+                                    </option>
+
+                                    <option value="INACTIVE">
+                                        Inactive
+                                    </option>
+
+                                </select>
+
+                                </div>
+
+
+                                <!-- NOTES -->
+
+                                <div class="form-group form-full">
+
+                                    <label for="customerNotes">
+                                    Notes
+                                </label>
+
+                                    <textarea id="customerNotes" rows="3" placeholder="Additional notes about the customer..."></textarea>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="customer-form-error" id="customerFormError"></div>
+
+
+                            <!-- FOOTER -->
+
+                            <div class="customer-modal-footer">
+
+                                <button type="button" class="cancel-customer-btn" id="cancelCustomerButton">
+                                Cancel
+                            </button>
+
+
+                                <button type="submit" class="save-customer-btn" id="saveCustomerButton">
+
+                                <i class="fa-solid fa-plus"></i>
+
+                                Add Customer
+
+                            </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/customers.js"></script>
+
+</body>
+
+</html>

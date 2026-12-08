@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Orders</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/orders.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div>
+
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SIDEBAR NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item active">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Invoices</span>
+
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- ================= MAIN ================= -->
+
+        <main class="main">
+
+
+            <!-- HEADER -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Orders</h1>
+
+                    <p>
+                        Manage your customer orders and order status.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <i class="fa-regular fa-bell notification-icon"></i>
+
+                    <div class="user-avatar">
+                        PS
+                    </div>
+
+                    <div class="user-info">
+
+                        <strong>
+                        Business Owner
+                    </strong>
+
+                        <span>
+                        Business
+                    </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- CONTENT -->
+
+            <section class="page-content">
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <h2>
+                            All Orders
+                        </h2>
+
+                        <p id="orderCount">
+                            0 orders
+                        </p>
+
+                    </div>
+
+
+                    <button id="addOrderBtn" class="primary-btn">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Create Order
+
+                </button>
+
+                </div>
+
+
+
+                <!-- STAT CARDS -->
+
+                <div class="order-stats">
+
+
+                    <div class="order-stat-card">
+
+                        <div class="order-stat-icon purple">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Total Orders
+                        </span>
+
+                            <strong id="totalOrders">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="order-stat-card">
+
+                        <div class="order-stat-icon orange">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Pending
+                        </span>
+
+                            <strong id="pendingOrders">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="order-stat-card">
+
+                        <div class="order-stat-icon blue">
+
+                            <i class="fa-solid fa-spinner"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Processing
+                        </span>
+
+                            <strong id="processingOrders">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="order-stat-card">
+
+                        <div class="order-stat-icon green">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Completed
+                        </span>
+
+                            <strong id="completedOrders">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TOOLBAR -->
+
+                <div class="orders-toolbar">
+
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="orderSearch" placeholder="Search orders...">
+
+                    </div>
+
+
+                    <select id="statusFilter">
+
+                    <option value="ALL">
+                        All Status
+                    </option>
+
+                    <option value="PENDING">
+                        Pending
+                    </option>
+
+                    <option value="CONFIRMED">
+                        Confirmed
+                    </option>
+
+                    <option value="PROCESSING">
+                        Processing
+                    </option>
+
+                    <option value="COMPLETED">
+                        Completed
+                    </option>
+
+                    <option value="CANCELLED">
+                        Cancelled
+                    </option>
+
+                </select>
+
+                </div>
+
+
+
+                <!-- MESSAGE -->
+
+                <div id="ordersMessage" class="orders-message">
+                </div>
+
+
+
+                <!-- TABLE -->
+
+                <div class="orders-table-container">
+
+
+                    <table class="orders-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Order
+                                </th>
+
+                                <th>
+                                    Customer
+                                </th>
+
+                                <th>
+                                    Date
+                                </th>
+
+                                <th>
+                                    Items
+                                </th>
+
+                                <th>
+                                    Amount
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Actions
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="ordersTableBody">
+
+                        </tbody>
+
+                    </table>
+
+
+
+                    <!-- EMPTY -->
+
+                    <div id="ordersEmpty" class="orders-empty">
+
+                        <div class="empty-icon">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </div>
+
+                        <h3>
+                            No orders yet
+                        </h3>
+
+                        <p>
+                            Create your first customer order.
+                        </p>
+
+                        <button id="emptyAddOrderBtn" class="primary-btn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Create Order
+
+                    </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =====================================================
+     CREATE ORDER MODAL
+===================================================== -->
+
+    <div id="orderModal" class="modal-overlay">
+
+
+        <div class="order-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>
+                        Create Order
+                    </h2>
+
+                    <p>
+                        Create a new order for your customer.
+                    </p>
+
+                </div>
+
+
+                <button id="closeOrderModal" class="modal-close">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+
+            <form id="orderForm">
+
+
+                <!-- CUSTOMER -->
+
+                <div class="form-group">
+
+                    <label>
+                    Customer <span>*</span>
+                </label>
+
+                    <select id="customerSelect" required>
+
+                    <option value="">
+                        Select customer
+                    </option>
+
+                </select>
+
+                </div>
+
+
+
+                <!-- PRODUCTS -->
+
+                <div class="order-items-section">
+
+
+                    <div class="section-title-row">
+
+                        <label>
+                        Products <span>*</span>
+                    </label>
+
+                        <button type="button" id="addOrderItemBtn" class="small-add-btn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Add Product
+
+                    </button>
+
+                    </div>
+
+
+                    <div id="orderItems">
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- TAX / DISCOUNT -->
+
+                <div class="two-column">
+
+
+                    <div class="form-group">
+
+                        <label>
+                        Tax Amount
+                    </label>
+
+                        <input type="number" id="taxAmount" min="0" step="0.01" value="0">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                        Discount Amount
+                    </label>
+
+                        <input type="number" id="discountAmount" min="0" step="0.01" value="0">
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TOTAL -->
+
+                <div class="order-total-box">
+
+                    <span>
+                    Order Total
+                </span>
+
+                    <strong id="orderTotal">
+                    ₹0.00
+                </strong>
+
+                </div>
+
+
+
+                <!-- NOTES -->
+
+                <div class="form-group">
+
+                    <label>
+                    Notes
+                </label>
+
+                    <textarea id="orderNotes" maxlength="500" placeholder="Additional notes about the order..."></textarea>
+
+                </div>
+
+
+
+                <!-- BUTTONS -->
+
+                <div class="modal-actions">
+
+                    <button type="button" id="cancelOrderModal" class="secondary-btn">
+
+                    Cancel
+
+                </button>
+
+
+                    <button type="submit" class="primary-btn">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Create Order
+
+                </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+     ORDER DETAILS MODAL
+===================================================== -->
+
+    <div id="detailsModal" class="modal-overlay">
+
+
+        <div class="details-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2 id="detailsOrderNumber">
+                        Order Details
+                    </h2>
+
+                    <p id="detailsCustomer">
+                    </p>
+
+                </div>
+
+
+                <button id="closeDetailsModal" class="modal-close">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+            <div id="orderDetailsContent">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="JS/orders.js"></script>
+
+</body>
+
+</html>
