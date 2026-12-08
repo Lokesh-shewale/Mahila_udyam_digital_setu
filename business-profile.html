@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Business Profile</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/business-profile.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+                </div>
+
+            </div>
+
+
+            <!-- ================= SIDEBAR NAVIGATION ================= -->
+
+            <nav class="sidebar-nav">
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Invoices</span>
+
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item active">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- ================= SIDEBAR BOTTOM ================= -->
+
+            <div class="sidebar-bottom">
+
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main">
+
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="page-heading">
+
+                    <h1>Business Profile</h1>
+
+                    <p>
+                        View your registered business information.
+                    </p>
+
+                </div>
+
+                <div class="topbar-right">
+
+                    <button class="icon-button">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            <span>PS</span>
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong id="profileUserName">
+                                Business Owner
+                            </strong>
+
+                            <span id="profileBusinessName">
+                                Business
+                            </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+
+            <section class="content business-profile-content">
+
+                <!-- ================= CREATE BUSINESS PROFILE ================= -->
+
+                <div class="create-business-card" id="createBusinessCard">
+
+                    <div class="create-business-header">
+
+                        <div class="create-business-icon">
+                            <i class="fa-solid fa-building-circle-check"></i>
+                        </div>
+
+                        <div>
+                            <h2>Create Business Profile</h2>
+                            <p>
+                                Add your business details to start using Mahila Udyam Setu.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <form id="createBusinessForm">
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label for="businessNameInput">
+                    Business Name <span>*</span>
+                </label>
+
+                                <input type="text" id="businessNameInput" placeholder="Enter business name" maxlength="200" required>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="businessTypeInput">
+                    Business Type <span>*</span>
+                </label>
+
+                                <input type="text" id="businessTypeInput" placeholder="e.g. Sole Proprietorship" maxlength="100" required>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="categoryInput">
+                    Business Category
+                </label>
+
+                                <input type="text" id="categoryInput" placeholder="e.g. Handicrafts">
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="msmeRegistrationInput">
+                    MSME Registration
+                </label>
+
+                                <input type="text" id="msmeRegistrationInput" placeholder="Enter MSME number if available">
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="contactNumberInput">
+                    Contact Number
+                </label>
+
+                                <input type="tel" id="contactNumberInput" placeholder="Enter contact number">
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="businessEmailInput">
+                    Business Email
+                </label>
+
+                                <input type="email" id="businessEmailInput" placeholder="Enter business email">
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="cityInput">
+                    City
+                </label>
+
+                                <input type="text" id="cityInput" placeholder="Enter city">
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="stateInput">
+                    State
+                </label>
+
+                                <input type="text" id="stateInput" placeholder="Enter state">
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="pincodeInput">
+                    Pincode
+                </label>
+
+                                <input type="text" id="pincodeInput" placeholder="Enter pincode">
+                            </div>
+
+
+                            <div class="form-group form-group-full">
+                                <label for="addressInput">
+                    Business Address
+                </label>
+
+                                <textarea id="addressInput" rows="3" placeholder="Enter complete business address"></textarea>
+                            </div>
+
+                        </div>
+
+
+                        <div class="create-business-actions">
+
+                            <button type="submit" class="primary-business-button" id="createBusinessBtn">
+                <i class="fa-solid fa-plus"></i>
+                Create Business Profile
+            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+                <div id="businessProfileView">
+
+                    <div class="profile-header-card">
+
+                        <div class="business-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+
+                        <div>
+
+                            <h2 id="businessNameHeader">
+                                Loading business...
+                            </h2>
+
+                            <p id="businessTypeHeader">
+                                Loading...
+                            </p>
+
+                        </div>
+
+                        <span class="profile-status" id="profileStatus">
+                        Loading...
+                    </span>
+
+                    </div>
+
+
+                    <div class="profile-grid">
+
+                        <!-- BASIC INFORMATION -->
+
+                        <div class="profile-card">
+
+                            <div class="card-title">
+
+                                <div class="card-title-icon">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                </div>
+
+                                <div>
+                                    <h3>Business Information</h3>
+                                    <p>Basic details about your business</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="details-grid">
+
+                                <div class="detail-item">
+                                    <span>Business Name</span>
+                                    <strong id="businessName">
+                                    —
+                                </strong>
+                                </div>
+
+                                <div class="detail-item">
+                                    <span>Business Type</span>
+                                    <strong id="businessType">
+                                    —
+                                </strong>
+                                </div>
+
+                                <div class="detail-item">
+                                    <span>Category</span>
+                                    <strong id="businessCategory">
+                                    —
+                                </strong>
+                                </div>
+
+                                <div class="detail-item">
+                                    <span>MSME Registration</span>
+                                    <strong id="msmeRegistration">
+                                    —
+                                </strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CONTACT INFORMATION -->
+
+                        <div class="profile-card">
+
+                            <div class="card-title">
+
+                                <div class="card-title-icon">
+                                    <i class="fa-solid fa-address-book"></i>
+                                </div>
+
+                                <div>
+                                    <h3>Contact Information</h3>
+                                    <p>Business contact details</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="details-grid">
+
+                                <div class="detail-item">
+                                    <span>Contact Number</span>
+                                    <strong id="contactNumber">
+                                    —
+                                </strong>
+                                </div>
+
+                                <div class="detail-item">
+                                    <span>Email</span>
+                                    <strong id="businessEmail">
+                                    —
+                                </strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- ADDRESS -->
+
+                        <div class="profile-card profile-card-full">
+
+                            <div class="card-title">
+
+                                <div class="card-title-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+
+                                <div>
+                                    <h3>Business Address</h3>
+                                    <p>Registered business location</p>
+                                </div>
+
+                            </div>
+
+
+                            <div class="address-box">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                <div>
+
+                                    <strong id="businessAddress">
+                                    —
+                                </strong>
+
+                                    <p id="businessLocation">
+                                        —
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- MESSAGE -->
+
+                    <div class="profile-message" id="profileMessage"></div>
+
+            </section>
+
+        </main>
+
+        </div>
+
+
+        <script src="js/business-profile.js"></script>
+
+</body>
+
+</html>

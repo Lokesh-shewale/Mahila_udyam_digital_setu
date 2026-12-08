@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Payments</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/payments.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div>
+
+                    <h2>Mahila Udyam</h2>
+
+                    <span>Setu</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= NAVIGATION ================= -->
+
+            <nav class="sidebar-nav">
+
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item active">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Invoices</span>
+
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN ================= -->
+
+        <main class="main">
+
+
+            <!-- HEADER -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Payments</h1>
+
+                    <p>
+                        Manage customer payments and transactions.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <i class="fa-regular fa-bell notification-icon"></i>
+
+                    <div class="user-avatar">
+                        PS
+                    </div>
+
+                    <div class="user-info">
+
+                        <strong>
+                        Business Owner
+                    </strong>
+
+                        <span>
+                        Business
+                    </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-down"></i>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= CONTENT ================= -->
+
+            <section class="page-content">
+
+
+                <!-- PAGE HEADING -->
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <h2>
+                            All Payments
+                        </h2>
+
+                        <p id="paymentCount">
+                            0 payments
+                        </p>
+
+                    </div>
+
+
+                    <button id="addPaymentBtn" class="primary-btn">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Create Payment
+
+                </button>
+
+                </div>
+
+
+                <!-- ================= STAT CARDS ================= -->
+
+                <div class="payment-stats">
+
+
+                    <div class="payment-stat-card">
+
+                        <div class="payment-stat-icon purple">
+
+                            <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Total Payments
+                        </span>
+
+                            <strong id="totalPayments">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-stat-card">
+
+                        <div class="payment-stat-icon green">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Paid
+                        </span>
+
+                            <strong id="paidPayments">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-stat-card">
+
+                        <div class="payment-stat-icon orange">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Pending
+                        </span>
+
+                            <strong id="pendingPayments">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-stat-card">
+
+                        <div class="payment-stat-icon red">
+
+                            <i class="fa-solid fa-circle-xmark"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Failed / Refunded
+                        </span>
+
+                            <strong id="failedPayments">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= TOOLBAR ================= -->
+
+                <div class="payments-toolbar">
+
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="paymentSearch" placeholder="Search payments...">
+
+                    </div>
+
+
+                    <select id="paymentStatusFilter">
+
+                    <option value="ALL">
+                        All Status
+                    </option>
+
+                    <option value="PENDING">
+                        Pending
+                    </option>
+
+                    <option value="PAID">
+                        Paid
+                    </option>
+
+                    <option value="FAILED">
+                        Failed
+                    </option>
+
+                    <option value="REFUNDED">
+                        Refunded
+                    </option>
+
+                </select>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div id="paymentsMessage" class="payments-message">
+                </div>
+
+
+                <!-- ================= TABLE ================= -->
+
+                <div class="payments-table-container">
+
+
+                    <table class="payments-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Payment
+                                </th>
+
+                                <th>
+                                    Order
+                                </th>
+
+                                <th>
+                                    Customer
+                                </th>
+
+                                <th>
+                                    Date
+                                </th>
+
+                                <th>
+                                    Amount
+                                </th>
+
+                                <th>
+                                    Method
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="paymentsTableBody">
+                        </tbody>
+
+
+                    </table>
+
+
+                    <!-- EMPTY -->
+
+                    <div id="paymentsEmpty" class="payments-empty">
+
+                        <div class="empty-icon">
+
+                            <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        </div>
+
+                        <h3>
+                            No payments yet
+                        </h3>
+
+                        <p>
+                            Create a payment for an existing order.
+                        </p>
+
+                        <button id="emptyAddPaymentBtn" class="primary-btn">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Create Payment
+
+                    </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- =====================================================
+     CREATE PAYMENT MODAL
+===================================================== -->
+
+    <div id="paymentModal" class="modal-overlay">
+
+
+        <div class="payment-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>
+                        Create Payment
+                    </h2>
+
+                    <p>
+                        Record a payment for an existing order.
+                    </p>
+
+                </div>
+
+
+                <button id="closePaymentModal" class="modal-close">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+            <form id="paymentForm">
+
+
+                <!-- ORDER -->
+
+                <div class="form-group">
+
+                    <label>
+                    Order <span>*</span>
+                </label>
+
+                    <select id="paymentOrderSelect" required>
+
+                    <option value="">
+                        Select order
+                    </option>
+
+                </select>
+
+                </div>
+
+
+                <!-- PAYMENT METHOD -->
+
+                <div class="form-group">
+
+                    <label>
+                    Payment Method <span>*</span>
+                </label>
+
+                    <select id="paymentMethod" required>
+
+                    <option value="">
+                        Select payment method
+                    </option>
+
+                    <option value="CASH">
+                        Cash
+                    </option>
+
+                    <option value="UPI">
+                        UPI
+                    </option>
+
+                    <option value="CARD">
+                        Card
+                    </option>
+
+                    <option value="BANK_TRANSFER">
+                        Bank Transfer
+                    </option>
+
+                    <option value="OTHER">
+                        Other
+                    </option>
+
+                </select>
+
+                </div>
+
+                <!-- PAYMENT AMOUNT -->
+
+                <div class="payment-amount-preview">
+
+                    <span>
+        Amount to Pay
+    </span>
+
+                    <strong id="paymentAmountPreview">
+        ₹0.00
+    </strong>
+
+                </div>
+
+
+                <!-- ================= UPI PAYMENT ================= -->
+
+                <div id="upiPaymentSection" class="upi-payment-section">
+
+                    <div class="upi-payment-header">
+
+                        <div class="upi-icon">
+                            <i class="fa-solid fa-qrcode"></i>
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Pay using UPI
+                            </h3>
+
+                            <p>
+                                Scan this QR code using Google Pay, PhonePe, Paytm, BHIM or another UPI app.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="upi-qr-wrapper">
+
+                        <div id="upiQrCode"></div>
+
+                    </div>
+
+
+                    <div class="upi-payment-details">
+
+                        <div>
+                            <span>UPI ID</span>
+                            <strong id="upiIdDisplay">
+                YOUR_UPI_ID@upi
+            </strong>
+                        </div>
+
+                        <div>
+                            <span>Amount</span>
+                            <strong id="upiAmountDisplay">
+                ₹0.00
+            </strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="upi-instruction">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                        <span>
+            Pay the exact amount shown above.
+            Your payment will remain pending until
+            the transaction is verified.
+        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- TRANSACTION ID -->
+
+                <div class="form-group">
+
+                    <label>
+                    Transaction ID
+                </label>
+
+                    <input type="text" id="transactionId" maxlength="150" placeholder="Enter UTR / Transaction ID after payment">
+
+                    <small id="transactionIdHelp" class="transaction-id-help">
+                         For UPI payments, enter the UTR / transaction ID shown by your UPI app after completing the payment.
+                    </small>
+
+                </div>
+
+
+                <!-- NOTES -->
+
+                <div class="form-group">
+
+                    <label>
+                    Notes
+                </label>
+
+                    <textarea id="paymentNotes" maxlength="500" placeholder="Optional payment notes"></textarea>
+
+                </div>
+
+
+                <!-- ACTIONS -->
+
+                <div class="modal-actions">
+
+                    <button type="button" id="cancelPaymentBtn" class="secondary-btn">
+
+                    Cancel
+
+                </button>
+
+
+                    <button type="submit" class="primary-btn">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Create Payment
+
+                </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="JS/payments.js"></script>
+
+</body>
+
+</html>
