@@ -1,0 +1,526 @@
+/* =========================================================
+   MAHILA UDYAM SETU
+   INVOICES CSS
+========================================================= */
+
+
+/* =========================================================
+   PAGE HEADING
+========================================================= */
+
+.invoice-heading {
+    margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   STAT CARDS
+========================================================= */
+
+.invoice-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.invoice-stat-card {
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.invoice-stat-card span {
+    display: block;
+    font-size: 13px;
+    color: #777777;
+    margin-bottom: 6px;
+}
+
+.invoice-stat-card strong {
+    display: block;
+    font-size: 25px;
+    color: #111111;
+}
+
+.invoice-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.invoice-stat-icon.purple {
+    background: #f0e4ff;
+    color: #7c3aed;
+}
+
+.invoice-stat-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.invoice-stat-icon.orange {
+    background: #fff0d5;
+    color: #f59e0b;
+}
+
+.invoice-stat-icon.red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* =========================================================
+   TOOLBAR
+========================================================= */
+
+.invoices-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.invoices-toolbar .search-box {
+    width: 310px;
+}
+
+.invoices-toolbar select {
+    height: 44px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 0 14px;
+    background: #ffffff;
+    color: #333333;
+    outline: none;
+}
+
+
+/* =========================================================
+   MESSAGE
+========================================================= */
+
+.invoice-message {
+    display: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.invoice-message.success {
+    display: block;
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.invoice-message.error {
+    display: block;
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.invoices-table-container {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow-x: auto;
+    border: 1px solid #eeeeee;
+}
+
+.invoices-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+.invoices-table th {
+    text-align: left;
+    padding: 17px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #777777;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.invoices-table td {
+    padding: 17px 14px;
+    font-size: 13px;
+    color: #333333;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.invoices-table tr:last-child td {
+    border-bottom: none;
+}
+
+.invoice-number {
+    font-weight: 700;
+    color: #111111;
+}
+
+.invoice-order {
+    color: #555555;
+}
+
+.invoice-customer {
+    font-weight: 600;
+    color: #222222;
+}
+
+.invoice-amount {
+    font-weight: 700;
+    color: #111111;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.invoice-status,
+.invoice-payment-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.invoice-payment-paid {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.invoice-payment-unpaid {
+    background: #fff0d5;
+    color: #c26a00;
+}
+
+.invoice-payment-failed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.invoice-payment-refunded {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.invoice-status-generated {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.invoice-action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.invoice-action-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s ease;
+}
+
+.invoice-action-btn.view {
+    background: #f0e4ff;
+    color: #7c3aed;
+}
+
+.invoice-action-btn:hover {
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.invoices-empty {
+    display: none;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.empty-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #f0e4ff;
+    color: #7c3aed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.invoices-empty h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: #111111;
+}
+
+.invoices-empty p {
+    margin: 0 0 20px;
+    color: #888888;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 560px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.invoice-view-modal {
+    max-width: 680px;
+}
+
+.modal-header {
+    padding: 22px 24px;
+    border-bottom: 1px solid #eeeeee;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.modal-header h2 {
+    margin: 0 0 5px;
+    font-size: 21px;
+}
+
+.modal-header p {
+    margin: 0;
+    color: #888888;
+    font-size: 13px;
+}
+
+.modal-close {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: #f5f5f5;
+    border-radius: 9px;
+    cursor: pointer;
+    color: #555555;
+}
+
+.modal-close:hover {
+    background: #eeeeee;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+#invoiceForm {
+    padding: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 12px 13px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.10);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 6px;
+    color: #999999;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+========================================================= */
+
+.modal-actions {
+    padding: 18px 24px;
+    border-top: 1px solid #eeeeee;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.secondary-btn {
+    height: 42px;
+    padding: 0 18px;
+    border: 1px solid #dddddd;
+    background: #ffffff;
+    color: #444444;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.primary-btn {
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   VIEW DETAILS
+========================================================= */
+
+.invoice-details-content {
+    padding: 24px;
+}
+
+.invoice-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.invoice-detail-box {
+    padding: 15px;
+    border-radius: 11px;
+    background: #f8f8fa;
+}
+
+.invoice-detail-box span {
+    display: block;
+    font-size: 11px;
+    color: #888888;
+    margin-bottom: 5px;
+}
+
+.invoice-detail-box strong {
+    display: block;
+    color: #222222;
+    font-size: 14px;
+}
+
+.invoice-detail-total {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #eeeeee;
+}
+
+.invoice-detail-total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #666666;
+    font-size: 13px;
+}
+
+.invoice-detail-total-row.final {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #eeeeee;
+    color: #111111;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+    .invoice-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .invoice-stats {
+        grid-template-columns: 1fr;
+    }
+    .invoices-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .invoices-toolbar .search-box {
+        width: 100%;
+    }
+    .invoice-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}

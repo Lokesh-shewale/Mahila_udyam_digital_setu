@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Inventory</title>
+
+    <link rel="stylesheet" href="CSS/dashboard.css">
+    <link rel="stylesheet" href="CSS/inventory.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+
+        <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div>
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Invoices</span>
+
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item active">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <!-- NOT CREATED YET -->
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout" id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+        <main class="main">
+
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+
+                <div class="page-heading">
+
+                    <h1>Inventory</h1>
+
+                    <p>
+                        Manage your stock and inventory.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+
+                    <button class="icon-button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            PS
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong>
+                            Business Owner
+                        </strong>
+
+                            <span>
+                            Business
+                        </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================================
+             CONTENT
+        ================================================== -->
+
+            <section class="inventory-content">
+
+
+                <!-- PAGE HEADER -->
+
+                <div class="inventory-heading">
+
+                    <div>
+
+                        <h2>
+                            Stock Overview
+                        </h2>
+
+                        <p id="inventoryCount">
+                            0 products
+                        </p>
+
+                    </div>
+
+
+                    <div class="inventory-actions">
+
+                        <button class="inventory-btn stock-in-btn" id="stockInBtn">
+
+                        <i class="fa-solid fa-arrow-down"></i>
+
+                        Stock In
+
+                    </button>
+
+
+                        <button class="inventory-btn stock-out-btn" id="stockOutBtn">
+
+                        <i class="fa-solid fa-arrow-up"></i>
+
+                        Stock Out
+
+                    </button>
+
+
+                        <button class="inventory-btn adjust-btn" id="adjustBtn">
+
+                        <i class="fa-solid fa-sliders"></i>
+
+                        Adjust Stock
+
+                    </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                 STATISTICS
+            ================================================== -->
+
+                <div class="inventory-stats">
+
+
+                    <div class="inventory-stat-card">
+
+                        <div class="inventory-stat-icon purple">
+
+                            <i class="fa-solid fa-boxes-stacked"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>Total Products</span>
+
+                            <strong id="totalProducts">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="inventory-stat-card">
+
+                        <div class="inventory-stat-icon green">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>In Stock</span>
+
+                            <strong id="inStockProducts">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="inventory-stat-card">
+
+                        <div class="inventory-stat-icon orange">
+
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>Low Stock</span>
+
+                            <strong id="lowStockProducts">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="inventory-stat-card">
+
+                        <div class="inventory-stat-icon red">
+
+                            <i class="fa-solid fa-circle-xmark"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>Out of Stock</span>
+
+                            <strong id="outOfStockProducts">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                 MESSAGE
+            ================================================== -->
+
+                <div id="inventoryMessage" class="inventory-message" style="display:none;">
+                </div>
+
+
+
+                <!-- =================================================
+                 TOOLBAR
+            ================================================== -->
+
+                <div class="inventory-toolbar">
+
+
+                    <div class="inventory-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="inventorySearch" placeholder="Search products...">
+
+                    </div>
+
+
+                    <select id="inventoryStatusFilter">
+
+                    <option value="ALL">
+                        All Status
+                    </option>
+
+                    <option value="IN_STOCK">
+                        In Stock
+                    </option>
+
+                    <option value="LOW_STOCK">
+                        Low Stock
+                    </option>
+
+                    <option value="OUT_OF_STOCK">
+                        Out of Stock
+                    </option>
+
+                </select>
+
+                </div>
+
+
+
+                <!-- =================================================
+                 INVENTORY TABLE
+            ================================================== -->
+
+                <div class="inventory-table-container">
+
+
+                    <table class="inventory-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Product
+                                </th>
+
+                                <th>
+                                    SKU
+                                </th>
+
+                                <th>
+                                    Current Stock
+                                </th>
+
+                                <th>
+                                    Low Stock Threshold
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Actions
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="inventoryTableBody">
+                        </tbody>
+
+
+                    </table>
+
+
+
+                    <!-- EMPTY STATE -->
+
+                    <div id="inventoryEmpty" class="inventory-empty">
+
+                        <div class="inventory-empty-icon">
+
+                            <i class="fa-solid fa-box-open"></i>
+
+                        </div>
+
+                        <h3>
+                            No inventory found
+                        </h3>
+
+                        <p>
+                            Your products will appear here.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+     STOCK MODAL
+========================================================= -->
+
+    <div id="stockModal" class="modal-overlay">
+
+
+        <div class="inventory-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h3 id="modalTitle">
+                        Stock In
+                    </h3>
+
+                    <p id="modalDescription">
+                        Add stock to a product.
+                    </p>
+
+                </div>
+
+
+                <button class="modal-close" id="modalClose">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+
+            <form id="stockForm">
+
+
+                <div class="form-group">
+
+                    <label>
+                    Product
+                </label>
+
+                    <select id="stockProduct" required>
+
+                    <option value="">
+                        Select product
+                    </option>
+
+                </select>
+
+                </div>
+
+
+
+                <div class="form-group" id="quantityGroup">
+
+                    <label>
+                    Quantity
+                </label>
+
+                    <input type="number" id="stockQuantity" min="1" placeholder="Enter quantity">
+
+                </div>
+
+
+
+                <div class="form-group" id="newStockGroup" style="display:none;">
+
+                    <label>
+                    New Stock
+                </label>
+
+                    <input type="number" id="newStock" min="0" placeholder="Enter new stock">
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label>
+                    Reason
+                </label>
+
+                    <textarea id="stockReason" rows="3" maxlength="500" placeholder="Enter reason"></textarea>
+
+                </div>
+
+
+
+                <div class="modal-actions">
+
+                    <button type="button" class="modal-cancel" id="modalCancel">
+
+                    Cancel
+
+                </button>
+
+
+                    <button type="submit" class="modal-submit" id="modalSubmit">
+
+                    Save
+
+                </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================================
+     HISTORY MODAL
+========================================================= -->
+
+    <div id="historyModal" class="modal-overlay">
+
+
+        <div class="history-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h3>
+                        Inventory History
+                    </h3>
+
+                    <p id="historyProductName">
+                        Product history
+                    </p>
+
+                </div>
+
+
+                <button class="modal-close" id="historyClose">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+            <div id="historyContent" class="history-content">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="JS/inventory.js"></script>
+
+</body>
+
+</html>

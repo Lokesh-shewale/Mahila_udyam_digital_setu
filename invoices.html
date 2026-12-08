@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Invoices</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/invoices.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+
+        <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+        <aside class="sidebar">
+
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div>
+
+                    <h2>Mahila Udyam</h2>
+
+                    <span>Setu</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item active">
+
+                        <i class="fa-solid fa-file-invoice"></i>
+
+                        <span>Invoices</span>
+
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <a href="notifications.html" class="nav-item">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge">
+                        3
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+        <main class="main">
+
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+
+                <button class="mobile-menu" id="mobileMenu">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+
+                <div>
+
+                    <h1>Invoices</h1>
+
+                    <p>
+                        Manage customer invoices and billing records.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="icon-button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            <span>PS</span>
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong>
+                            Business Owner
+                        </strong>
+
+                            <span>
+                            Business
+                        </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- =================================================
+             CONTENT
+        ================================================== -->
+
+            <section class="content">
+
+
+                <!-- PAGE HEADING -->
+
+                <div class="page-heading invoice-heading">
+
+                    <div>
+
+                        <h2>
+                            All Invoices
+                        </h2>
+
+                        <p id="invoiceCount">
+                            0 invoices
+                        </p>
+
+                    </div>
+
+
+                    <button id="createInvoiceBtn" class="primary-btn">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Create Invoice
+
+                </button>
+
+                </div>
+
+
+                <!-- =================================================
+                 STAT CARDS
+            ================================================== -->
+
+                <div class="invoice-stats">
+
+
+                    <div class="invoice-stat-card">
+
+                        <div class="invoice-stat-icon purple">
+
+                            <i class="fa-solid fa-file-invoice"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Total Invoices
+                        </span>
+
+                            <strong id="totalInvoices">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="invoice-stat-card">
+
+                        <div class="invoice-stat-icon green">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Paid
+                        </span>
+
+                            <strong id="paidInvoices">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="invoice-stat-card">
+
+                        <div class="invoice-stat-icon orange">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Unpaid
+                        </span>
+
+                            <strong id="unpaidInvoices">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="invoice-stat-card">
+
+                        <div class="invoice-stat-icon red">
+
+                            <i class="fa-solid fa-circle-xmark"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                            Failed / Refunded
+                        </span>
+
+                            <strong id="failedInvoices">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                 TOOLBAR
+            ================================================== -->
+
+                <div class="invoices-toolbar">
+
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="invoiceSearch" placeholder="Search invoices...">
+
+                    </div>
+
+
+                    <select id="invoiceStatusFilter">
+
+                    <option value="ALL">
+                        All Payment Status
+                    </option>
+
+                    <option value="PAID">
+                        Paid
+                    </option>
+
+                    <option value="UNPAID">
+                        Unpaid
+                    </option>
+
+                    <option value="FAILED">
+                        Failed
+                    </option>
+
+                    <option value="REFUNDED">
+                        Refunded
+                    </option>
+
+                </select>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div id="invoiceMessage" class="invoice-message">
+                </div>
+
+
+                <!-- =================================================
+                 TABLE
+            ================================================== -->
+
+                <div class="invoices-table-container">
+
+
+                    <table class="invoices-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Invoice
+                                </th>
+
+                                <th>
+                                    Order
+                                </th>
+
+                                <th>
+                                    Customer
+                                </th>
+
+                                <th>
+                                    Issued
+                                </th>
+
+                                <th>
+                                    Due Date
+                                </th>
+
+                                <th>
+                                    Amount
+                                </th>
+
+                                <th>
+                                    Payment
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Actions
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="invoicesTableBody">
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY -->
+
+                    <div id="invoicesEmpty" class="invoices-empty">
+
+                        <div class="empty-icon">
+
+                            <i class="fa-solid fa-file-invoice"></i>
+
+                        </div>
+
+                        <h3>
+                            No invoices yet
+                        </h3>
+
+                        <p>
+                            Create your first invoice from a customer order.
+                        </p>
+
+                        <button class="primary-btn" onclick="openInvoiceModal()">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Create Invoice
+
+                    </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- =========================================================
+     CREATE INVOICE MODAL
+========================================================= -->
+
+    <div id="invoiceModal" class="modal">
+
+
+        <div class="modal-content">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>
+                        Create Invoice
+                    </h2>
+
+                    <p>
+                        Generate an invoice from an existing order.
+                    </p>
+
+                </div>
+
+
+                <button id="closeInvoiceModal" class="modal-close">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+            <form id="invoiceForm">
+
+
+                <!-- ORDER -->
+
+                <div class="form-group">
+
+                    <label for="invoiceOrder">
+                    Order
+                </label>
+
+                    <select id="invoiceOrder" required>
+
+                    <option value="">
+                        Select Order
+                    </option>
+
+                </select>
+
+                    <small>
+                    Only orders without an invoice can be selected.
+                </small>
+
+                </div>
+
+
+                <!-- DUE DATE -->
+
+                <div class="form-group">
+
+                    <label for="invoiceDueDate">
+                    Due Date
+                </label>
+
+                    <input type="datetime-local" id="invoiceDueDate">
+
+                </div>
+
+
+                <!-- NOTES -->
+
+                <div class="form-group">
+
+                    <label for="invoiceNotes">
+                    Notes
+                </label>
+
+                    <textarea id="invoiceNotes" rows="4" maxlength="500" placeholder="Add any notes for this invoice..."></textarea>
+
+                </div>
+
+
+                <!-- ACTIONS -->
+
+                <div class="modal-actions">
+
+                    <button type="button" id="cancelInvoiceBtn" class="secondary-btn">
+
+                    Cancel
+
+                </button>
+
+
+                    <button type="submit" class="primary-btn">
+
+                    <i class="fa-solid fa-file-invoice"></i>
+
+                    Create Invoice
+
+                </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================================
+     VIEW INVOICE MODAL
+========================================================= -->
+
+    <div id="viewInvoiceModal" class="modal">
+
+
+        <div class="modal-content invoice-view-modal">
+
+
+            <div class="modal-header">
+
+                <div>
+
+                    <h2>
+                        Invoice Details
+                    </h2>
+
+                    <p id="viewInvoiceNumber">
+                        Invoice
+                    </p>
+
+                </div>
+
+
+                <button id="closeViewInvoiceModal" class="modal-close">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            </div>
+
+
+            <div id="invoiceDetailsContent" class="invoice-details-content">
+            </div>
+
+
+            <div class="modal-actions">
+
+                <button type="button" id="closeViewInvoiceBtn" class="secondary-btn">
+
+                Close
+
+            </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/invoices.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Notifications</title>
+
+    <link rel="stylesheet" href="CSS/dashboard.css">
+    <link rel="stylesheet" href="CSS/notifications.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+
+        <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+        <aside class="sidebar">
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div class="brand-text">
+
+                    <h2>Mahila Udyam</h2>
+
+                    <span>Setu</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="sidebar-nav">
+
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    MAIN
+                </span>
+
+
+                    <a href="dashboard.html" class="nav-item">
+
+                        <i class="fa-solid fa-chart-line"></i>
+
+                        <span>Dashboard</span>
+
+                    </a>
+
+
+                    <a href="products.html" class="nav-item">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <span>Products</span>
+
+                    </a>
+
+
+                    <a href="customers.html" class="nav-item">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <span>Customers</span>
+
+                    </a>
+
+
+                    <a href="orders.html" class="nav-item">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span>Orders</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    BUSINESS
+                </span>
+
+
+                    <a href="payments.html" class="nav-item">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <span>Payments</span>
+
+                    </a>
+
+
+                    <a href="invoices.html" class="nav-item">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Invoices</span>
+                    </a>
+
+
+                    <a href="inventory.html" class="nav-item">
+
+                        <i class="fa-solid fa-warehouse"></i>
+
+                        <span>Inventory</span>
+
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">
+                    SYSTEM
+                </span>
+
+
+                    <a href="notifications.html" class="nav-item active">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                        <span>Notifications</span>
+
+                        <span class="notification-badge" id="sidebarNotificationBadge" style="display:none;">
+                        0
+                    </span>
+
+                    </a>
+
+
+                    <a href="business-profile.html" class="nav-item">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <span>Business Profile</span>
+
+                    </a>
+
+                    <a href="verification.html" class="nav-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <span>Audit Logs</span>
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="nav-item">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>Settings</span>
+
+                </a>
+
+
+                <a href="#" class="nav-item logout" id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Logout</span>
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+        <main class="main">
+
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+
+                <div class="page-heading">
+
+                    <h1>Notifications</h1>
+
+                    <p>
+                        Stay updated with your business activity.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+
+                    <button class="icon-button" id="topNotificationButton">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"
+                          id="topNotificationDot"
+                          style="display:none;">
+                    </span>
+
+                </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            PS
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong>
+                            Business Owner
+                        </strong>
+
+                            <span>
+                            Business
+                        </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================================
+             CONTENT
+        ================================================== -->
+
+            <section class="notifications-content">
+
+
+                <!-- HEADER -->
+
+                <div class="notifications-page-header">
+
+                    <div>
+
+                        <h2>
+                            All Notifications
+                        </h2>
+
+                        <p id="notificationSummary">
+                            0 notifications
+                        </p>
+
+                    </div>
+
+
+                    <div class="notification-actions">
+
+                        <button class="refresh-btn" id="refreshNotifications">
+
+                        <i class="fa-solid fa-rotate"></i>
+
+                        Refresh
+
+                    </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                 STAT CARDS
+            ================================================== -->
+
+                <div class="notification-stats">
+
+
+                    <div class="notification-stat-card">
+
+                        <div class="notification-stat-icon purple">
+
+                            <i class="fa-solid fa-bell"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>Total</span>
+
+                            <strong id="totalNotifications">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="notification-stat-card">
+
+                        <div class="notification-stat-icon orange">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>Unread</span>
+
+                            <strong id="unreadNotifications">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="notification-stat-card">
+
+                        <div class="notification-stat-icon green">
+
+                            <i class="fa-solid fa-envelope-open"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>Read</span>
+
+                            <strong id="readNotifications">
+                            0
+                        </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                 MESSAGE
+            ================================================== -->
+
+                <div id="notificationMessage" class="notification-message" style="display:none;">
+                </div>
+
+
+
+                <!-- =================================================
+                 TOOLBAR
+            ================================================== -->
+
+                <div class="notifications-toolbar">
+
+
+                    <div class="notification-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text" id="notificationSearch" placeholder="Search notifications...">
+
+                    </div>
+
+
+                    <select id="notificationFilter">
+
+                    <option value="ALL">
+                        All Notifications
+                    </option>
+
+                    <option value="UNREAD">
+                        Unread
+                    </option>
+
+                    <option value="READ">
+                        Read
+                    </option>
+
+                </select>
+
+                </div>
+
+
+
+                <!-- =================================================
+                 NOTIFICATIONS LIST
+            ================================================== -->
+
+                <div id="notificationsList" class="notifications-list">
+                </div>
+
+
+
+                <!-- EMPTY STATE -->
+
+                <div id="notificationsEmpty" class="notifications-empty">
+
+                    <div class="notifications-empty-icon">
+
+                        <i class="fa-regular fa-bell-slash"></i>
+
+                    </div>
+
+                    <h3>
+                        No notifications
+                    </h3>
+
+                    <p>
+                        You don't have any notifications right now.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="JS/notifications.js"></script>
+
+</body>
+
+</html>

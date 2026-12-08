@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahila Udyam Setu - Verification</title>
+
+    <link rel="stylesheet" href="CSS/dashboard.css">
+    <link rel="stylesheet" href="CSS/verification.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-logo">
+                    <i class="fa-solid fa-venus"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h2>Mahila Udyam</h2>
+                    <span>Setu</span>
+                </div>
+            </div>
+
+
+            <nav class="sidebar-nav">
+
+                <!-- MAIN -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">MAIN</span>
+
+                    <a href="dashboard.html" class="nav-item">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Dashboard</span>
+                    </a>
+
+                    <a href="products.html" class="nav-item">
+                        <i class="fa-solid fa-box"></i>
+                        <span>Products</span>
+                    </a>
+
+                    <a href="customers.html" class="nav-item">
+                        <i class="fa-solid fa-users"></i>
+                        <span>Customers</span>
+                    </a>
+
+                    <a href="orders.html" class="nav-item">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Orders</span>
+                    </a>
+
+                </div>
+
+
+                <!-- BUSINESS -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">BUSINESS</span>
+
+                    <a href="payments.html" class="nav-item">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                        <span>Payments</span>
+                    </a>
+
+                    <a href="invoices.html" class="nav-item">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span>Invoices</span>
+                    </a>
+
+                    <a href="inventory.html" class="nav-item">
+                        <i class="fa-solid fa-warehouse"></i>
+                        <span>Inventory</span>
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM -->
+
+                <div class="nav-section">
+
+                    <span class="nav-section-title">SYSTEM</span>
+
+                    <a href="notifications.html" class="nav-item">
+                        <i class="fa-solid fa-bell"></i>
+                        <span>Notifications</span>
+                    </a>
+
+                    <a href="business-profile.html" class="nav-item">
+                        <i class="fa-solid fa-building"></i>
+                        <span>Business Profile</span>
+                    </a>
+
+                    <a href="verification.html" class="nav-item active">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Verification</span>
+                    </a>
+
+                    <a href="audit-logs.html" class="nav-item">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Audit Logs</span>
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR BOTTOM -->
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+                <a href="#" class="nav-item logout" id="logoutBtn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN ================= -->
+
+        <main class="main">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <button class="mobile-menu" id="mobileMenu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="page-heading">
+
+                    <h1>Verification</h1>
+
+                    <p>
+                        Verify identity and business registration documents.
+                    </p>
+
+                </div>
+
+
+                <div class="topbar-right">
+
+                    <button class="icon-button" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                    </button>
+
+
+                    <div class="profile">
+
+                        <div class="profile-avatar">
+                            <span>PS</span>
+                        </div>
+
+                        <div class="profile-info">
+
+                            <strong id="verificationUserName">
+                                Business Owner
+                            </strong>
+
+                            <span>
+                                Verification
+                            </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- CONTENT -->
+
+            <section class="content verification-content">
+
+                <div class="verification-intro">
+
+                    <div>
+                        <h2>Document Verification</h2>
+
+                        <p>
+                            Complete the available demo verification processes for your business registration.
+                        </p>
+                    </div>
+
+                    <div class="demo-badge">
+                        <i class="fa-solid fa-flask"></i> College Demo
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+
+                <div id="verificationMessage" class="verification-message hidden">
+                </div>
+
+
+                <!-- ================= IDENTITY ================= -->
+
+                <div class="verification-grid">
+
+                    <div class="verification-card">
+
+                        <div class="card-icon identity-icon">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>Identity Verification</h3>
+
+                                <p>
+                                    Verify identity using a demo Aadhaar or PAN document.
+                                </p>
+                            </div>
+
+                            <span class="status-badge pending" id="identityStatus">
+                                Not Verified
+                            </span>
+
+                        </div>
+
+
+                        <form id="identityForm" class="verification-form">
+
+                            <div class="form-group">
+
+                                <label for="identityDocumentType">
+                                    Document Type
+                                </label>
+
+                                <select id="identityDocumentType" name="document_type" required>
+
+                                    <option value="">
+                                        Select document type
+                                    </option>
+
+                                    <option value="DEMO_AADHAAR">
+                                        Demo Aadhaar
+                                    </option>
+
+                                    <option value="DEMO_PAN">
+                                        Demo PAN
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="identityDocumentFile">
+                                    Upload Document
+                                </label>
+
+                                <input type="file" id="identityDocumentFile" name="document_file" accept=".pdf,.jpg,.jpeg,.png" required>
+
+                                <small>
+                                    PDF, JPG, JPEG or PNG — maximum 5 MB
+                                </small>
+
+                            </div>
+
+
+                            <button type="submit" class="primary-button" id="identitySubmitBtn">
+
+                                <i class="fa-solid fa-shield-halved"></i>
+
+                                Verify Identity
+
+                            </button>
+
+                        </form>
+
+
+                        <!-- IDENTITY RESULT -->
+
+                        <div id="identityResult" class="verification-result hidden">
+
+                            <div class="result-row">
+
+                                <span>Verification Status</span>
+
+                                <strong id="identityVerificationStatus">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div class="result-row">
+
+                                <span>Gender</span>
+
+                                <strong id="identityGender">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div class="result-row">
+
+                                <span>Business Registration</span>
+
+                                <strong id="identityEligibility">
+                                    —
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ================= MSME ================= -->
+
+                    <div class="verification-card">
+
+                        <div class="card-icon msme-icon">
+                            <i class="fa-solid fa-building-circle-check"></i>
+                        </div>
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>MSME Verification</h3>
+
+                                <p>
+                                    Verify your business registration using a demo MSME certificate.
+                                </p>
+                            </div>
+
+                            <span class="status-badge pending" id="msmeStatus">
+                                Not Verified
+                            </span>
+
+                        </div>
+
+
+                        <form id="msmeForm" class="verification-form">
+
+                            <div class="form-group">
+
+                                <label for="msmeDocumentFile">
+                                    Upload MSME Certificate
+                                </label>
+
+                                <input type="file" id="msmeDocumentFile" name="document_file" accept=".pdf,.jpg,.jpeg,.png" required>
+
+                                <small>
+                                    PDF, JPG, JPEG or PNG — maximum 5 MB
+                                </small>
+
+                            </div>
+
+
+                            <button type="submit" class="primary-button" id="msmeSubmitBtn">
+
+                                <i class="fa-solid fa-building-circle-check"></i>
+
+                                Verify MSME
+
+                            </button>
+
+                        </form>
+
+
+                        <!-- MSME RESULT -->
+
+                        <div id="msmeResult" class="verification-result hidden">
+
+                            <div class="result-row">
+
+                                <span>Verification Status</span>
+
+                                <strong id="msmeVerificationStatus">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div class="result-row">
+
+                                <span>Business Name</span>
+
+                                <strong id="msmeBusinessName">
+                                    —
+                                </strong>
+
+                            </div>
+
+
+                            <div class="result-row">
+
+                                <span>Registration Number</span>
+
+                                <strong id="msmeRegistrationNumber">
+                                    —
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INFORMATION -->
+
+                <div class="verification-info">
+
+                    <div class="info-icon">
+                        <i class="fa-solid fa-circle-info"></i>
+                    </div>
+
+                    <div>
+
+                        <strong>Demo Verification</strong>
+
+                        <p>
+                            These verification services are configured for the college project demonstration. No real Aadhaar, PAN or MSME government API is contacted.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="JS/verification.js"></script>
+
+</body>
+
+</html>
